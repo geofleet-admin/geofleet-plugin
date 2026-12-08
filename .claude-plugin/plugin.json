@@ -8,7 +8,7 @@
     "url": "https://geofleet.ai"
   },
   "homepage": "https://geofleet.ai/docs/ai-connector",
-  "repository": "https://github.com/geofleet/geofleet-plugin",
+  "repository": "https://github.com/geofleet-admin/geofleet-plugin",
   "license": "MIT",
   "keywords": [
     "logistics",
