@@ -1,0 +1,23 @@
+{
+  "name": "geofleet",
+  "displayName": "GeoFleet",
+  "version": "0.1.0",
+  "description": "Ask about your deliveries and fleet in GeoFleet: orders, trips, drivers, vehicles, live locations, SLA and failure reports, KPIs and Autopilot proposals. Read-only; signs in with your GeoFleet account.",
+  "author": {
+    "name": "GeoFleet",
+    "url": "https://geofleet.ai"
+  },
+  "homepage": "https://geofleet.ai/docs/ai-connector",
+  "repository": "https://github.com/geofleet/geofleet-plugin",
+  "license": "MIT",
+  "keywords": [
+    "logistics",
+    "delivery",
+    "fleet",
+    "last-mile",
+    "dispatch",
+    "geofleet"
+  ],
+  "privacyPolicyUrl": "https://geofleet.ai/privacy",
+  "icon": "./assets/icon.png"
+}

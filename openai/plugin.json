@@ -1,0 +1,28 @@
+{
+  "name": "geofleet",
+  "version": "0.1.0",
+  "description": "Ask about your deliveries and fleet in GeoFleet: orders, trips, drivers, vehicles, live locations, delivery reports, KPIs and Autopilot proposals. Read-only.",
+  "author": { "name": "GeoFleet", "url": "https://geofleet.ai" },
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "GeoFleet",
+    "shortDescription": "Delivery & fleet operations",
+    "longDescription": "GeoFleet runs last-mile delivery and fleet operations. Connect your GeoFleet account to ask about orders, trips, drivers and vehicles; see live vehicle and driver locations; and get reports on SLA breaches, failure reasons, failure hotspots, hub performance, vehicle utilisation and the driver leaderboard, plus any KPI over any period. See what GeoFleet Autopilot's agents proposed and what is waiting for approval. You sign in with your GeoFleet account and see only what your role and hubs allow. Read-only: nothing is assigned, edited or deleted.",
+    "developerName": "GeoFleet",
+    "category": "Productivity",
+    "capabilities": ["Orders", "Trips", "Drivers", "Vehicles", "Live locations", "Delivery reports", "KPIs", "Autopilot"],
+    "websiteURL": "https://geofleet.ai",
+    "supportURL": "https://geofleet.ai/contact",
+    "privacyPolicyURL": "https://geofleet.ai/privacy",
+    "termsOfServiceURL": "https://geofleet.ai/terms",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "Give me today's delivery briefing",
+      "Why were deliveries late last week?",
+      "Who are my top 10 drivers this month?"
+    ]
+  }
+}

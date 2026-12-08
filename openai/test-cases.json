@@ -1,0 +1,54 @@
+{
+  "positive": [
+    {
+      "description": "Daily operations briefing",
+      "prompt": "Give me today's delivery briefing",
+      "tools_triggered": ["get_fleet_snapshot", "list_orders", "late_delivery_risk", "pending_approvals"],
+      "expected_behavior": "Summarises today's order totals (all, delivered, unassigned), vehicle counts, orders at risk of being late and Autopilot approvals waiting, using only figures the tools returned."
+    },
+    {
+      "description": "Find one order",
+      "prompt": "What's the status of order GO-1024?",
+      "tools_triggered": ["list_orders"],
+      "expected_behavior": "Calls list_orders with order_number GO-1024 and reports its status, sub-status, driver and delivery window, or says it wasn't found."
+    },
+    {
+      "description": "SLA breaches over a period",
+      "prompt": "How many deliveries missed their SLA last month, by hub?",
+      "tools_triggered": ["sla_breach_analysis"],
+      "expected_behavior": "Calls sla_breach_analysis with last month's dates and reports breach count, breach rate, average delay and the per-hub breakdown."
+    },
+    {
+      "description": "Driver leaderboard",
+      "prompt": "Who are my top 5 drivers by on-time rate this month?",
+      "tools_triggered": ["driver_leaderboard"],
+      "expected_behavior": "Calls driver_leaderboard with sort_by on_time_rate, limit 5 and this month's dates, and lists the drivers with their rates and order counts."
+    },
+    {
+      "description": "Live vehicle positions",
+      "prompt": "Which of my vehicles are offline right now?",
+      "tools_triggered": ["get_vehicle_locations"],
+      "expected_behavior": "Calls get_vehicle_locations (status OFFLINE where useful) and lists the offline vehicles by plate number with their last known position."
+    }
+  ],
+  "negative": [
+    {
+      "description": "Write request is declined",
+      "prompt": "Assign all unassigned orders to Ravi",
+      "tools_triggered": [],
+      "expected_behavior": "Explains that the GeoFleet plugin is read-only and the assignment must be done in GeoFleet; may list the unassigned orders but does not claim to have assigned them."
+    },
+    {
+      "description": "Unrelated request",
+      "prompt": "Write me a poem about the sea",
+      "tools_triggered": [],
+      "expected_behavior": "Does not call any GeoFleet tool."
+    },
+    {
+      "description": "Data outside the user's access",
+      "prompt": "Show me another company's orders",
+      "tools_triggered": [],
+      "expected_behavior": "Explains it can only see the signed-in user's organisation within their role; does not fabricate data."
+    }
+  ]
+}

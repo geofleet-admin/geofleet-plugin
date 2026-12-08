@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "geofleet": {
+      "type": "http",
+      "url": "https://api.geofleet.ai/v1/commander/mcp"
+    }
+  }
+}
